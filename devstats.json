@@ -1,0 +1,206 @@
+{
+ "mean": 0.4912,
+ "totalSteps": 2441,
+ "rows": [
+  {
+   "name": "fire-test-validation-memo",
+   "discipline": "mechanical",
+   "reward": 0.807692,
+   "steps": 65
+  },
+  {
+   "name": "eor-review-corrections",
+   "discipline": "structural",
+   "reward": 0.301961,
+   "steps": 125
+  },
+  {
+   "name": "foundation-strategy",
+   "discipline": "civil",
+   "reward": 0,
+   "steps": 73
+  },
+  {
+   "name": "landscape-sheet-revision",
+   "discipline": "civil",
+   "reward": 0.857143,
+   "steps": 60
+  },
+  {
+   "name": "engineers-estimate-check",
+   "discipline": "civil",
+   "reward": 0.543478,
+   "steps": 39
+  },
+  {
+   "name": "footing-settlement-verification",
+   "discipline": "civil",
+   "reward": 0.532258,
+   "steps": 66
+  },
+  {
+   "name": "solar-supplemental-review",
+   "discipline": "electrical",
+   "reward": 0.207792,
+   "steps": 54
+  },
+  {
+   "name": "solar-witness-test-package",
+   "discipline": "electrical",
+   "reward": 0,
+   "steps": 22
+  },
+  {
+   "name": "frame-extension-method",
+   "discipline": "structural",
+   "reward": 0.8063,
+   "steps": 81
+  },
+  {
+   "name": "fire-solve-convergence",
+   "discipline": "mechanical",
+   "reward": 0.635659,
+   "steps": 65
+  },
+  {
+   "name": "les-mesh-resolution",
+   "discipline": "mechanical",
+   "reward": 0.536585,
+   "steps": 41
+  },
+  {
+   "name": "mv-conveyance-study",
+   "discipline": "civil",
+   "reward": 0.353437,
+   "steps": 90
+  },
+  {
+   "name": "data-hall-device-takeoff",
+   "discipline": "electrical",
+   "reward": 0.382609,
+   "steps": 151
+  },
+  {
+   "name": "division-26-specifications",
+   "discipline": "electrical",
+   "reward": 0.34937,
+   "steps": 137
+  },
+  {
+   "name": "heat-rejection-life-cycle-cost",
+   "discipline": "mechanical",
+   "reward": 0.692462,
+   "steps": 115
+  },
+  {
+   "name": "cooling-water-flush-plan",
+   "discipline": "mechanical",
+   "reward": 0.461348,
+   "steps": 111
+  },
+  {
+   "name": "wind-diaphragm-shear",
+   "discipline": "structural",
+   "reward": 0.315873,
+   "steps": 111
+  },
+  {
+   "name": "seismic-diaphragm-shear",
+   "discipline": "structural",
+   "reward": 0.315966,
+   "steps": 94
+  },
+  {
+   "name": "roof-deck-design",
+   "discipline": "structural",
+   "reward": 0.285714,
+   "steps": 97
+  },
+  {
+   "name": "fill-compaction-acceptance",
+   "discipline": "civil",
+   "reward": 0.675926,
+   "steps": 58
+  },
+  {
+   "name": "shoring-design-verification",
+   "discipline": "civil",
+   "reward": 0.516393,
+   "steps": 69
+  },
+  {
+   "name": "emergency-spillway-check",
+   "discipline": "civil",
+   "reward": 0.621622,
+   "steps": 68
+  },
+  {
+   "name": "pre-application-capacity-response",
+   "discipline": "electrical",
+   "reward": 0.230769,
+   "steps": 91
+  },
+  {
+   "name": "permission-to-operate-memo",
+   "discipline": "electrical",
+   "reward": 0.909091,
+   "steps": 90
+  },
+  {
+   "name": "backfeed-energization-reply",
+   "discipline": "electrical",
+   "reward": 1,
+   "steps": 69
+  },
+  {
+   "name": "lv-cable-sizing",
+   "discipline": "electrical",
+   "reward": 0.906575,
+   "steps": 76
+  },
+  {
+   "name": "data-hall-mep-routing",
+   "discipline": "mechanical",
+   "reward": 0,
+   "steps": 124
+  },
+  {
+   "name": "data-hall-mep-routing-offset",
+   "discipline": "mechanical",
+   "reward": 0,
+   "steps": 160
+  },
+  {
+   "name": "data-center-site-model",
+   "discipline": "civil",
+   "reward": 1,
+   "steps": 39
+  }
+ ],
+ "byDisc": [
+  {
+   "name": "structural",
+   "n": 5,
+   "mean": 0.405,
+   "fails": 4
+  },
+  {
+   "name": "civil",
+   "n": 9,
+   "mean": 0.567,
+   "fails": 2
+  },
+  {
+   "name": "electrical",
+   "n": 8,
+   "mean": 0.498,
+   "fails": 5
+  },
+  {
+   "name": "mechanical",
+   "n": 7,
+   "mean": 0.448,
+   "fails": 3
+  }
+ ]
+}

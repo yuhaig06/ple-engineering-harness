@@ -16,6 +16,8 @@ We started from the organizers' Pi-on-Opus template and analyzed where long-hori
 
 Our mitigations (detailed below): aggressive workspace reconnaissance before planning, a persistent bash/read/write tool surface so verification is programmatic rather than verbal, `thinking=max` for hard reasoning turns, and `STOP_BEFORE_SEC=90` so the last model call always lands before the evaluator kills the container.
 
+**Post-analysis harness revision.** After the dev run we hardened the agent's system prompt (`NOTE` in `harness.py`) into an explicit four-stage workflow — (1) RECON: inventory the workspace and extract specs/schemas/units from the files themselves, (2) COMPUTE: all engineering math in Python with SI↔Imperial unit assertions and code-table cross-checks, (3) DELIVER: one file per requirement in the exact requested format, (4) VERIFY: a pre-completion audit confirming every requested output exists, is non-empty, parses (no NaN/Inf), and satisfies the stated physical/geometric constraints. `uv run python -m kit check` passes end-to-end on the revised harness (build, model, listen, smoke, MCP). The shipped dev artifacts were produced by the pre-revision prompt; the leaderboard reproduction run measures the current harness, and we expect the VERIFY stage to convert several near-miss multi-deliverable tasks into full marks.
+
 ## 2. Engineering Reasoning — Dev Task Walkthrough
 
 Task: `backfeed-energization-reply` (reward **1.000**, 69 steps). The instruction asked for a legally precise reply letter on whether a solar site could energize by a fixed date, plus an OpenProject work package.

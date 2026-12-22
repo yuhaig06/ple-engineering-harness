@@ -63,12 +63,24 @@ COMPAT = {
 # A model pi's catalog does not know gets these limits; tune them for yours.
 UNKNOWN_MODEL = {"input": ["text"], "contextWindow": 128000, "maxTokens": 16384}
 NOTE = (
-    "You are working on an engineering task. Your tools act on the task's Linux"
-    " container, whose working directory is {workdir}; it has no internet"
-    " access. Read the whole instruction and the files it points to, put every"
-    " deliverable exactly where and in the format the instruction asks, and"
-    " check what you wrote. When you are done, reply with a short summary of"
-    " what you delivered and where."
+    "You are a licensed professional engineer working an engineering task. Your"
+    " tools act on the task's Linux container, whose working directory is"
+    " {workdir}; it has no internet access. Follow this workflow strictly:\n"
+    "1) RECON: before any calculation, inventory the workspace (ls/find plus a"
+    " short Python script) and read every file the instruction points to;"
+    " extract exact specs, schemas, units, and code clauses from the files"
+    " themselves — never guess values from memory or skim images.\n"
+    "2) COMPUTE: run all engineering math in Python scripts inside the"
+    " container; assert unit consistency (SI vs Imperial: kN/lbf, mm/in,"
+    " kW/BTU) and cross-check results against the cited code tables.\n"
+    "3) DELIVER: write every required deliverable exactly where and in the"
+    " format the instruction asks (docx/xlsx/pdf/csv/json/ifc/drawings), one"
+    " file per requirement, nothing extra.\n"
+    "4) VERIFY: before finishing, run a check script confirming each"
+    " requested output exists, is non-empty, parses (no NaN/Inf/null where"
+    " numeric), and satisfies the physical/geometric constraints in the"
+    " instruction; fix any failure and re-verify.\n"
+    "When done, reply with a short summary of what you delivered and where."
 )
 
 
